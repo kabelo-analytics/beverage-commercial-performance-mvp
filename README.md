@@ -37,6 +37,7 @@ The dataset is synthetic but designed with realistic patterns:
 5. Where do **stockout events** cluster (risk hotspots)?
 
 ---
+data-analytics, python, pandas, matplotlib, power-bi, fmcg, retail-analytics, business-intelligence, portfolio
 
 ## Pipeline output (created by `src/build_kpis.py`)
 Running the script creates 4 processed tables in `data/processed/`:
