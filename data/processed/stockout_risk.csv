@@ -1,0 +1,649 @@
+province,channel,sku_id,sku_name,brand,category,days,units,revenue,gross_profit,stockout_events,promo_events,stockout_rate,risk_score,risk_rank
+Eastern Cape,Retail,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,15919,109004.01,34980.66,45,146,0.0616,0.596,1
+Eastern Cape,Retail,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,15522,104909.29,40803.43,44,116,0.0602,0.5809,2
+Eastern Cape,Retail,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,9602,1238225.5,366267.88,44,125,0.0602,0.552,3
+Eastern Cape,Retail,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,11245,291693.62,103902.12,40,124,0.0547,0.5102,4
+Eastern Cape,Retail,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,11411,85362.0,28307.0,38,124,0.052,0.4858,5
+Eastern Cape,Retail,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,11167,279822.18,102490.22,37,128,0.0506,0.4716,6
+Eastern Cape,Retail,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,11171,66575.9,25131.49,36,140,0.0492,0.4586,7
+Eastern Cape,Retail,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,16082,258915.52,103885.04,34,154,0.0465,0.4504,8
+Eastern Cape,Retail,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,15725,113339.32,40532.57,33,163,0.0451,0.4358,9
+Eastern Cape,Retail,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,15896,657056.2,265855.64,32,139,0.0438,0.4237,10
+Eastern Cape,Retail,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,6240,411892.67,123292.67,35,134,0.0479,0.4186,11
+Eastern Cape,Retail,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,6271,95349.77,29566.98,34,152,0.0465,0.4066,12
+Eastern Cape,Retail,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,6146,79630.55,25422.83,33,146,0.0451,0.3934,13
+Eastern Cape,Retail,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,5480,54857.81,20936.61,32,158,0.0438,0.3771,14
+Eastern Cape,Retail,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,5441,89204.29,36372.18,32,138,0.0438,0.3768,15
+Eastern Cape,Retail,SKU006,Black Label | 330ml can,Black Label,Beer,731,9783,115068.89,35141.78,30,146,0.041,0.3767,16
+Eastern Cape,Retail,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,9574,1147260.15,355298.87,30,125,0.041,0.3758,17
+Eastern Cape,Retail,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,6217,82465.98,26886.0,30,145,0.041,0.3581,18
+Eastern Cape,Retail,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,11296,96598.43,32550.11,28,146,0.0383,0.3574,19
+Eastern Cape,Retail,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,9793,1250802.5,369922.15,27,148,0.0369,0.3391,20
+Eastern Cape,Retail,SKU037,Viper | 250ml can,Viper,Energy Drink,731,5329,59031.29,24552.66,28,148,0.0383,0.3287,21
+Eastern Cape,Retail,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,6122,77424.42,20489.82,26,140,0.0356,0.3104,22
+Eastern Cape,Retail,SKU036,Viper | 500ml can,Viper,Energy Drink,731,5328,84643.87,35093.47,25,123,0.0342,0.2935,23
+Eastern Cape,Retail,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,9954,537494.4,121019.04,19,138,0.026,0.2394,24
+Eastern Cape,Tavern,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,5707,392112.48,128163.73,38,74,0.052,0.4498,1
+Eastern Cape,Tavern,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,6562,47615.22,17233.16,37,72,0.0506,0.4447,2
+Eastern Cape,Tavern,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,2683,68360.94,25754.9,39,79,0.0534,0.4216,3
+Eastern Cape,Tavern,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,6673,107843.81,43516.09,34,82,0.0465,0.4095,4
+Eastern Cape,Tavern,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,9796,1190624.6,380299.48,32,80,0.0438,0.4025,5
+Eastern Cape,Tavern,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,9681,1267265.06,388133.45,32,78,0.0438,0.402,6
+Eastern Cape,Tavern,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,6436,44149.72,14222.32,33,84,0.0451,0.3955,7
+Eastern Cape,Tavern,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,5827,80261.69,28168.31,33,87,0.0451,0.391,8
+Eastern Cape,Tavern,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,5988,80946.72,28132.56,31,79,0.0424,0.3688,9
+Eastern Cape,Tavern,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,5855,76956.58,22505.079999999998,30,72,0.041,0.3557,10
+Eastern Cape,Tavern,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,3196,32542.09,12758.85,32,73,0.0438,0.3535,11
+Eastern Cape,Tavern,SKU006,Black Label | 330ml can,Black Label,Beer,731,9711,116330.42,36991.55,28,78,0.0383,0.3516,12
+Eastern Cape,Tavern,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,9681,1257362.57,386556.62,28,80,0.0383,0.3515,13
+Eastern Cape,Tavern,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,9632,528239.75,125236.87,28,91,0.0383,0.3513,14
+Eastern Cape,Tavern,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,2699,20507.14,7012.14,32,86,0.0438,0.3461,15
+Eastern Cape,Tavern,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,2621,22857.71,7996.64,31,82,0.0424,0.3338,16
+Eastern Cape,Tavern,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,6521,269570.59,109088.78,27,87,0.0369,0.3241,17
+Eastern Cape,Tavern,SKU036,Viper | 500ml can,Viper,Energy Drink,731,3039,48833.88,20571.18,29,80,0.0397,0.3184,18
+Eastern Cape,Tavern,SKU037,Viper | 250ml can,Viper,Energy Drink,731,3186,35839.13,15225.71,28,62,0.0383,0.309,19
+Eastern Cape,Tavern,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,2721,71963.63,26522.93,28,71,0.0383,0.3029,20
+Eastern Cape,Tavern,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,6700,45373.92,17702.920000000002,25,68,0.0342,0.3013,21
+Eastern Cape,Tavern,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,5790,91828.02,31090.92,23,83,0.0315,0.2729,22
+Eastern Cape,Tavern,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,3093,51507.24,21474.21,21,73,0.0287,0.2307,23
+Eastern Cape,Tavern,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,2635,16044.019999999999,6268.17,21,78,0.0287,0.2261,24
+Eastern Cape,Wholesale,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,24036,390574.83,158867.79,65,64,0.0889,0.8968,1
+Eastern Cape,Wholesale,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,24512,1020477.52,417237.2,57,70,0.078,0.7883,2
+Eastern Cape,Wholesale,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,24048,166005.26,54182.06,56,65,0.0766,0.7727,3
+Eastern Cape,Wholesale,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,16840,2047708.32,654703.52,58,62,0.0793,0.7717,4
+Eastern Cape,Wholesale,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,23935,162833.34,63981.79,54,59,0.0739,0.7451,5
+Eastern Cape,Wholesale,SKU006,Black Label | 330ml can,Black Label,Beer,731,16587,198559.02,63043.23,50,69,0.0684,0.6646,6
+Eastern Cape,Wholesale,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,15403,411349.09,154118.99,50,58,0.0684,0.6595,7
+Eastern Cape,Wholesale,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,16754,2180062.52,673040.22,49,61,0.067,0.6517,8
+Eastern Cape,Wholesale,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,24019,174738.48,63530.51,47,75,0.0643,0.6486,9
+Eastern Cape,Wholesale,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,16725,918897.09,219123.09,47,62,0.0643,0.6253,10
+Eastern Cape,Wholesale,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,15302,117582.91,41072.91,46,85,0.0629,0.6061,11
+Eastern Cape,Wholesale,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,15411,136001.68,48621.31,45,68,0.0616,0.594,12
+Eastern Cape,Wholesale,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,15453,95083.77,37753.14,44,71,0.0602,0.5807,13
+Eastern Cape,Wholesale,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,15348,395359.22,151632.98,44,65,0.0602,0.5803,14
+Eastern Cape,Wholesale,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,8144,135727.91999999998,56649.68,47,58,0.0643,0.579,15
+Eastern Cape,Wholesale,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,16762,2197241.55,675084.33,42,62,0.0575,0.5593,16
+Eastern Cape,Wholesale,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,8536,112340.36,32955.56,45,63,0.0616,0.5576,17
+Eastern Cape,Wholesale,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,7922,80495.88,31458.7,44,77,0.0602,0.5404,18
+Eastern Cape,Wholesale,SKU036,Viper | 500ml can,Viper,Energy Drink,731,8240,132722.18,56090.18,41,59,0.0561,0.5058,19
+Eastern Cape,Wholesale,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,8480,583015.4,190815.4,40,71,0.0547,0.4948,20
+Eastern Cape,Wholesale,SKU037,Viper | 250ml can,Viper,Energy Drink,731,8126,91344.34,38769.12,37,69,0.0506,0.4555,21
+Eastern Cape,Wholesale,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,8462,134606.1,45839.72,36,69,0.0492,0.4449,22
+Eastern Cape,Wholesale,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,8567,118487.95,41898.97,34,58,0.0465,0.4211,23
+Eastern Cape,Wholesale,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,8450,114561.87,40032.87,34,61,0.0465,0.4205,24
+Free State,Retail,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,10997,74229.99,28812.38,42,130,0.0575,0.5351,1
+Free State,Retail,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,6895,890779.36,264644.41,36,127,0.0492,0.4349,2
+Free State,Retail,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,6926,373164.27,83380.43,34,152,0.0465,0.4112,3
+Free State,Retail,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,6884,825401.88,255957.4,34,130,0.0465,0.4109,4
+Free State,Retail,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,10972,452830.04,182809.12,32,150,0.0438,0.4075,5
+Free State,Retail,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,7928,68032.79,23081.03,33,118,0.0451,0.4049,6
+Free State,Retail,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,6813,876171.41,263342.06,32,113,0.0438,0.3866,7
+Free State,Retail,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,11035,75689.9,24377.15,30,132,0.041,0.3817,8
+Free State,Retail,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,7855,202391.78,71213.28,31,156,0.0424,0.3803,9
+Free State,Retail,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,11072,178441.44,71707.36,29,144,0.0397,0.3697,10
+Free State,Retail,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,10965,79278.47,28510.52,29,143,0.0397,0.3693,11
+Free State,Retail,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,4495,68340.01,21187.46,32,140,0.0438,0.3684,12
+Free State,Retail,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,4341,54800.76,14429.46,31,139,0.0424,0.3551,13
+Free State,Retail,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,8060,48050.6,18148.0,27,140,0.0369,0.3319,14
+Free State,Retail,SKU037,Viper | 250ml can,Viper,Energy Drink,731,3827,42493.67,17732.98,29,132,0.0397,0.3275,15
+Free State,Retail,SKU036,Viper | 500ml can,Viper,Energy Drink,731,3741,59485.9,24694.6,29,125,0.0397,0.3266,16
+Free State,Retail,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,4467,58013.57,18614.63,28,135,0.0383,0.3219,17
+Free State,Retail,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,4480,295236.48,88036.48,27,135,0.0369,0.3102,18
+Free State,Retail,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,7796,57897.52,18917.52,25,145,0.0342,0.3065,19
+Free State,Retail,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,4359,57320.630000000005,18351.17,26,159,0.0356,0.2983,20
+Free State,Retail,SKU006,Black Label | 330ml can,Black Label,Beer,731,6900,81324.22,24951.22,22,136,0.0301,0.2661,21
+Free State,Retail,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,3897,63940.63,26100.76,23,138,0.0315,0.2604,22
+Free State,Retail,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,8279,206327.53,74857.01000000001,21,146,0.0287,0.2589,23
+Free State,Retail,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,3763,37802.26,14509.289999999999,21,143,0.0287,0.2363,24
+Free State,Tavern,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,4588,74088.94,29860.62,37,88,0.0506,0.4266,1
+Free State,Tavern,SKU006,Black Label | 330ml can,Black Label,Beer,731,6894,82705.47,26381.489999999998,35,69,0.0479,0.4234,2
+Free State,Tavern,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,4636,192058.7,77966.74,35,82,0.0479,0.4044,3
+Free State,Tavern,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,6900,899087.89,278432.89,33,63,0.0451,0.3987,4
+Free State,Tavern,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,6785,371360.95,87476.55,33,101,0.0451,0.3979,5
+Free State,Tavern,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,6579,800430.03,256215.15,31,77,0.0424,0.3728,6
+Free State,Tavern,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,4645,31895.34,10296.09,32,81,0.0438,0.3698,7
+Free State,Tavern,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,1943,14787.82,5072.820000000001,35,67,0.0479,0.3627,8
+Free State,Tavern,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,4562,32997.75,11875.69,31,84,0.0424,0.3573,9
+Free State,Tavern,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,4358,58932.38,20494.82,31,77,0.0424,0.3553,10
+Free State,Tavern,SKU037,Viper | 250ml can,Viper,Energy Drink,731,2177,24395.79,10310.6,32,83,0.0438,0.3367,11
+Free State,Tavern,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,1929,16831.879999999997,5894.45,31,81,0.0424,0.3208,12
+Free State,Tavern,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,4613,31164.12,12112.43,27,84,0.0369,0.3113,13
+Free State,Tavern,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,6853,898929.1,276608.17,25,71,0.0342,0.3021,14
+Free State,Tavern,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,1897,11550.6,4512.7300000000005,28,74,0.0383,0.2891,15
+Free State,Tavern,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,4116,53898.090000000004,15619.289999999999,25,108,0.0342,0.2846,16
+Free State,Tavern,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,2170,22059.989999999998,8627.69,25,84,0.0342,0.2628,17
+Free State,Tavern,SKU036,Viper | 500ml can,Viper,Energy Drink,731,2161,34660.45,14563.15,25,87,0.0342,0.2626,18
+Free State,Tavern,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,4151,284674.41,92690.66,23,88,0.0315,0.2624,19
+Free State,Tavern,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,4174,66215.86,22430.6,21,82,0.0287,0.2393,20
+Free State,Tavern,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,1993,52528.32,19245.22,23,81,0.0315,0.2393,20
+Free State,Tavern,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,2237,37162.869999999995,15441.6,22,75,0.0301,0.2322,21
+Free State,Tavern,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,4122,56774.72,19924.04,19,85,0.026,0.2164,22
+Free State,Tavern,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,1920,48887.17,18397.57,20,83,0.0274,0.2072,23
+Free State,Wholesale,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,17159,118273.67,38484.32,45,77,0.0616,0.6006,1
+Free State,Wholesale,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,11707,1531941.77,468829.1,43,68,0.0588,0.5508,2
+Free State,Wholesale,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,17448,118559.48,46499.24,41,67,0.0561,0.5479,3
+Free State,Wholesale,SKU006,Black Label | 330ml can,Black Label,Beer,731,11924,142703.74,45284.66,42,71,0.0575,0.5397,4
+Free State,Wholesale,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,11470,1490214.58,458488.08,42,70,0.0575,0.5375,5
+Free State,Wholesale,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,5964,80823.39,28220.91,45,68,0.0616,0.5355,6
+Free State,Wholesale,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,11878,651626.37,154650.85,41,73,0.0561,0.5264,7
+Free State,Wholesale,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,10860,66817.98,26527.38,41,80,0.0561,0.5213,8
+Free State,Wholesale,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,11818,1435595.78,458010.82,39,72,0.0534,0.5008,9
+Free State,Wholesale,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,17134,713564.9,291897.16,37,69,0.0506,0.4933,10
+Free State,Wholesale,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,10976,292798.44,109499.24,38,83,0.052,0.4838,11
+Free State,Wholesale,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,16883,122856.48,44688.19,36,70,0.0492,0.4789,12
+Free State,Wholesale,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,5910,93998.02,32002.12,40,71,0.0547,0.475,13
+Free State,Wholesale,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,5708,94838.65,39413.97,40,75,0.0547,0.4731,14
+Free State,Wholesale,SKU036,Viper | 500ml can,Viper,Energy Drink,731,5851,94339.2,39924.9,39,59,0.0534,0.4632,15
+Free State,Wholesale,SKU037,Viper | 250ml can,Viper,Energy Drink,731,5833,65577.8,27838.29,39,62,0.0534,0.4631,16
+Free State,Wholesale,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,10931,96466.5,34487.73,36,65,0.0492,0.4575,17
+Free State,Wholesale,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,16946,275672.01,112312.56999999999,31,55,0.0424,0.4129,18
+Free State,Wholesale,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,10718,82449.25,28859.25,32,61,0.0438,0.4065,19
+Free State,Wholesale,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,6101,84333.90000000001,29790.96,34,68,0.0465,0.4053,20
+Free State,Wholesale,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,5777,58801.06,23041.43,34,73,0.0465,0.4028,21
+Free State,Wholesale,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,11012,283678.96,108808.40000000001,30,63,0.041,0.3816,22
+Free State,Wholesale,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,5977,78729.54,23143.44,29,60,0.0397,0.3452,23
+Free State,Wholesale,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,6057,417278.05,137141.8,26,58,0.0356,0.31,24
+Gauteng,Retail,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,24989,1032035.35,417056.06,38,155,0.052,0.5266,1
+Gauteng,Retail,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,15317,1828620.2,561597.96,39,148,0.0534,0.5146,2
+Gauteng,Retail,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,25064,180913.0,64866.68,36,148,0.0492,0.4984,3
+Gauteng,Retail,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,18232,108979.06,41338.34,37,134,0.0506,0.4964,4
+Gauteng,Retail,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,25246,170564.21,66298.23,35,135,0.0479,0.4855,5
+Gauteng,Retail,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,24763,169602.77,54454.82,35,142,0.0479,0.4846,6
+Gauteng,Retail,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,9818,130150.57,42377.65,34,138,0.0465,0.4274,7
+Gauteng,Retail,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,25056,403577.9,162038.06,30,145,0.041,0.4153,8
+Gauteng,Retail,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,15678,2000279.54,590043.44,31,152,0.0424,0.4096,9
+Gauteng,Retail,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,17605,150638.61,50818.26,30,129,0.041,0.4008,10
+Gauteng,Retail,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,15437,1991551.75,589717.78,30,126,0.041,0.3954,11
+Gauteng,Retail,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,15174,818869.73,183989.57,29,146,0.0397,0.3822,12
+Gauteng,Retail,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,9938,126381.76,33958.36,29,115,0.0397,0.3654,13
+Gauteng,Retail,SKU036,Viper | 500ml can,Viper,Energy Drink,731,8493,134793.49,55808.590000000004,29,128,0.0397,0.3592,14
+Gauteng,Retail,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,9732,643837.2,193732.2,27,131,0.0369,0.3389,15
+Gauteng,Retail,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,17867,448233.85,164505.89,25,122,0.0342,0.3348,16
+Gauteng,Retail,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,17990,465315.82,164882.82,24,139,0.0328,0.3214,17
+Gauteng,Retail,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,17926,133807.81,44177.81,23,133,0.0315,0.3085,18
+Gauteng,Retail,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,9977,129684.06999999999,41686.93,24,147,0.0328,0.302,19
+Gauteng,Retail,SKU037,Viper | 250ml can,Viper,Energy Drink,731,8590,94939.6,39362.3,24,155,0.0328,0.2971,20
+Gauteng,Retail,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,8417,84717.7,32616.47,23,131,0.0315,0.2847,21
+Gauteng,Retail,SKU006,Black Label | 330ml can,Black Label,Beer,731,15387,181767.8,56056.01,20,126,0.0274,0.2642,22
+Gauteng,Retail,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,8355,136911.46,55784.409999999996,20,148,0.0274,0.2474,23
+Gauteng,Retail,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,9790,149138.74,46441.64,17,138,0.0233,0.2141,24
+Gauteng,Tavern,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,15141,1983146.06,608191.85,38,84,0.052,0.5005,1
+Gauteng,Tavern,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,10519,169820.57,68417.41,35,82,0.0479,0.4436,2
+Gauteng,Tavern,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,15126,1835131.75,583909.03,31,102,0.0424,0.4081,3
+Gauteng,Tavern,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,10525,435889.61,176869.36,30,81,0.041,0.3797,4
+Gauteng,Tavern,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,9285,147355.79,49956.14,30,77,0.041,0.3746,5
+Gauteng,Tavern,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,5012,50763.32,19739.04,30,100,0.041,0.3493,6
+Gauteng,Tavern,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,10620,76804.35,27633.75,26,88,0.0356,0.33,7
+Gauteng,Tavern,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,15546,851366.92,200922.28,24,92,0.0328,0.3166,8
+Gauteng,Tavern,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,10451,70405.03,27242.4,25,95,0.0342,0.3165,9
+Gauteng,Tavern,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,10411,71417.74,23006.59,25,94,0.0342,0.3164,10
+Gauteng,Tavern,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,9488,130881.31,46058.59,25,74,0.0342,0.3132,11
+Gauteng,Tavern,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,9413,645607.63,210256.38,25,95,0.0342,0.3129,12
+Gauteng,Tavern,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,4188,25527.01,9989.53,26,80,0.0356,0.2969,13
+Gauteng,Tavern,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,15351,1994473.72,613651.27,22,80,0.0301,0.2901,14
+Gauteng,Tavern,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,9397,123471.54,36079.44,23,82,0.0315,0.2882,15
+Gauteng,Tavern,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,4215,32111.86,11036.86,25,69,0.0342,0.2855,16
+Gauteng,Tavern,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,5055,83893.42,34809.37,24,82,0.0328,0.2797,17
+Gauteng,Tavern,SKU006,Black Label | 330ml can,Black Label,Beer,731,15146,181123.81,57380.99,21,98,0.0287,0.2763,18
+Gauteng,Tavern,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,9529,128746.70999999999,44700.93,22,88,0.0301,0.2758,19
+Gauteng,Tavern,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,4243,37113.18,13055.37,23,71,0.0315,0.2631,20
+Gauteng,Tavern,SKU037,Viper | 250ml can,Viper,Energy Drink,731,4900,54897.7,23194.7,22,81,0.0301,0.2558,21
+Gauteng,Tavern,SKU036,Viper | 500ml can,Viper,Energy Drink,731,4980,79863.68,33549.68,21,78,0.0287,0.2443,22
+Gauteng,Tavern,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,4512,114824.18,43173.62,21,82,0.0287,0.2415,23
+Gauteng,Tavern,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,4344,114621.76,42076.96,17,79,0.0233,0.1952,24
+Gauteng,Wholesale,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,38090,262976.51,85858.01,65,69,0.0889,0.9377,1
+Gauteng,Wholesale,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,37860,615262.8099999999,250292.41,62,65,0.0848,0.8939,2
+Gauteng,Wholesale,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,24395,628111.02,240718.42,52,72,0.0711,0.7183,3
+Gauteng,Wholesale,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,38230,278125.62,101120.72,48,74,0.0657,0.6932,4
+Gauteng,Wholesale,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,38190,1592807.46,652951.5599999999,47,60,0.0643,0.6784,5
+Gauteng,Wholesale,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,26308,3448388.38,1059358.9,48,64,0.0657,0.6687,6
+Gauteng,Wholesale,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,12910,131569.85,51656.95,51,62,0.0698,0.6607,7
+Gauteng,Wholesale,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,24059,642485.76,240700.46,47,70,0.0643,0.6487,8
+Gauteng,Wholesale,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,24055,212381.65,75989.8,46,56,0.0629,0.6345,9
+Gauteng,Wholesale,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,26718,1468864.43,350983.31,44,61,0.0602,0.6136,10
+Gauteng,Wholesale,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,26638,3239087.49,1035592.13,42,64,0.0575,0.5859,11
+Gauteng,Wholesale,SKU006,Black Label | 330ml can,Black Label,Beer,731,27289,327155.77999999997,104204.65,40,62,0.0547,0.5587,12
+Gauteng,Wholesale,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,13115,903244.77,296676.02,42,52,0.0575,0.5452,13
+Gauteng,Wholesale,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,26679,3466071.61,1066295.56,39,67,0.0534,0.5442,14
+Gauteng,Wholesale,SKU037,Viper | 250ml can,Viper,Energy Drink,731,12546,141479.72,60307.1,42,45,0.0575,0.5426,15
+Gauteng,Wholesale,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,24613,151606.17,60291.94,39,60,0.0534,0.5399,16
+Gauteng,Wholesale,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,37761,256843.24,100890.31,37,60,0.0506,0.5333,17
+Gauteng,Wholesale,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,24440,187996.32,65796.32,38,57,0.052,0.5254,18
+Gauteng,Wholesale,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,13626,216820.86,73884.12,40,64,0.0547,0.5207,19
+Gauteng,Wholesale,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,13584,188016.42,66575.46,37,47,0.0506,0.4815,20
+Gauteng,Wholesale,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,13154,173100.33,50768.13,37,72,0.0506,0.4799,21
+Gauteng,Wholesale,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,13686,185440.8,64730.28,36,69,0.0492,0.4686,22
+Gauteng,Wholesale,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,12993,216709.03,90547.0,33,55,0.0451,0.4272,23
+Gauteng,Wholesale,SKU036,Viper | 500ml can,Viper,Energy Drink,731,13086,210475.38,88775.58,27,70,0.0369,0.3498,24
+KwaZulu-Natal,Retail,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,15094,377593.93,137901.21,40,124,0.0547,0.5263,1
+KwaZulu-Natal,Retail,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,21371,883853.95,357913.64,36,129,0.0492,0.4905,2
+KwaZulu-Natal,Retail,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,21178,142908.17,55443.03,36,133,0.0492,0.4901,3
+KwaZulu-Natal,Retail,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,20921,143179.83,45897.18,35,152,0.0479,0.4765,4
+KwaZulu-Natal,Retail,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,14945,128090.21,43352.06,36,129,0.0492,0.4729,5
+KwaZulu-Natal,Retail,SKU006,Black Label | 330ml can,Black Label,Beer,731,13007,153314.44,47047.25,36,132,0.0492,0.4661,6
+KwaZulu-Natal,Retail,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,12993,1661085.11,492364.76,36,132,0.0492,0.466,7
+KwaZulu-Natal,Retail,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,8528,112684.07,36443.75,37,139,0.0506,0.458,8
+KwaZulu-Natal,Retail,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,13082,1569114.44,486971.4,35,126,0.0479,0.454,9
+KwaZulu-Natal,Retail,SKU037,Viper | 250ml can,Viper,Energy Drink,731,7230,80392.88,33614.78,37,130,0.0506,0.4496,10
+KwaZulu-Natal,Retail,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,20901,151158.71,54387.08,33,131,0.0451,0.4486,11
+KwaZulu-Natal,Retail,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,15079,89996.08,34052.99,34,140,0.0465,0.4474,12
+KwaZulu-Natal,Retail,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,7479,75045.79,28750.78,36,152,0.0492,0.4389,13
+KwaZulu-Natal,Retail,SKU036,Viper | 500ml can,Viper,Energy Drink,731,7197,113811.57,46879.47,36,153,0.0492,0.437,14
+KwaZulu-Natal,Retail,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,21127,342074.29,138410.01,32,107,0.0438,0.4362,15
+KwaZulu-Natal,Retail,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,13303,1714815.39,506769.96,33,134,0.0451,0.4283,16
+KwaZulu-Natal,Retail,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,8511,130526.73,41246.34,34,131,0.0465,0.4208,17
+KwaZulu-Natal,Retail,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,13166,710973.14,160107.69999999998,31,137,0.0424,0.4022,18
+KwaZulu-Natal,Retail,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,15420,115668.51,38568.51,30,117,0.041,0.3954,19
+KwaZulu-Natal,Retail,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,8627,569448.16,170449.41,31,137,0.0424,0.3843,20
+KwaZulu-Natal,Retail,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,8574,108661.64,28923.44,31,128,0.0424,0.384,21
+KwaZulu-Natal,Retail,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,15483,400063.59,141497.49,29,147,0.0397,0.383,22
+KwaZulu-Natal,Retail,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,8485,109550.79,34713.09,26,156,0.0356,0.322,23
+KwaZulu-Natal,Retail,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,7350,120716.08,49347.58,23,127,0.0315,0.2804,24
+KwaZulu-Natal,Tavern,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,12973,713781.51,170991.19,41,70,0.0561,0.5313,1
+KwaZulu-Natal,Tavern,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,12989,1690511.57,522151.02,39,74,0.0534,0.5058,2
+KwaZulu-Natal,Tavern,SKU006,Black Label | 330ml can,Black Label,Beer,731,13230,158038.47,49949.37,36,106,0.0492,0.4669,3
+KwaZulu-Natal,Tavern,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,8040,108683.26,37770.46,36,82,0.0492,0.4424,4
+KwaZulu-Natal,Tavern,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,8765,59407.42,23207.97,33,63,0.0451,0.4094,5
+KwaZulu-Natal,Tavern,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,7956,104472.5,30481.7,33,77,0.0451,0.4051,6
+KwaZulu-Natal,Tavern,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,8864,60828.55,19610.95,32,87,0.0438,0.3981,7
+KwaZulu-Natal,Tavern,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,8069,554436.17,181244.92,32,77,0.0438,0.394,8
+KwaZulu-Natal,Tavern,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,13000,1581659.98,506299.98,30,71,0.041,0.3884,9
+KwaZulu-Natal,Tavern,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,3674,93435.17,35092.05,34,84,0.0465,0.3817,10
+KwaZulu-Natal,Tavern,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,13217,1727746.77,527511.0,29,87,0.0397,0.3767,11
+KwaZulu-Natal,Tavern,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,3806,33271.43,11691.41,31,77,0.0424,0.3496,12
+KwaZulu-Natal,Tavern,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,8990,65208.08,23584.38,28,79,0.0383,0.3487,13
+KwaZulu-Natal,Tavern,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,3696,97377.7,35654.5,30,95,0.041,0.3368,14
+KwaZulu-Natal,Tavern,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,8707,140554.58,56619.1,27,84,0.0369,0.3348,15
+KwaZulu-Natal,Tavern,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,7933,109245.87,38324.85,27,89,0.0369,0.3313,16
+KwaZulu-Natal,Tavern,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,4289,43656.38,17107.47,28,79,0.0383,0.3203,17
+KwaZulu-Natal,Tavern,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,4186,69583.91,28937.85,25,75,0.0342,0.2852,18
+KwaZulu-Natal,Tavern,SKU037,Viper | 250ml can,Viper,Energy Drink,731,4162,46700.07,19771.93,25,69,0.0342,0.285,19
+KwaZulu-Natal,Tavern,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,7857,124698.87,42278.94,21,84,0.0287,0.2574,20
+KwaZulu-Natal,Tavern,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,9049,374973.71,152277.82,20,76,0.0274,0.2496,21
+KwaZulu-Natal,Tavern,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,3706,28167.21,9637.210000000001,22,75,0.0301,0.2474,22
+KwaZulu-Natal,Tavern,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,3636,22161.35,8671.79,22,66,0.0301,0.2468,23
+KwaZulu-Natal,Tavern,SKU036,Viper | 500ml can,Viper,Energy Drink,731,4260,68343.35,28725.350000000002,18,83,0.0246,0.2056,24
+KwaZulu-Natal,Wholesale,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,31727,231031.26,84135.25,58,64,0.0793,0.8219,1
+KwaZulu-Natal,Wholesale,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,32064,521421.85,212324.89,55,67,0.0752,0.7802,2
+KwaZulu-Natal,Wholesale,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,32936,223847.23,87821.55,51,73,0.0698,0.7261,3
+KwaZulu-Natal,Wholesale,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,32828,227015.61,74365.41,51,55,0.0698,0.7259,4
+KwaZulu-Natal,Wholesale,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,20713,553635.05,207727.95,52,52,0.0711,0.7066,5
+KwaZulu-Natal,Wholesale,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,22361,2907142.59,895770.64,50,70,0.0684,0.685,6
+KwaZulu-Natal,Wholesale,SKU006,Black Label | 330ml can,Black Label,Beer,731,22933,274693.97,87331.36,48,67,0.0657,0.6597,7
+KwaZulu-Natal,Wholesale,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,22749,2978299.35,912462.66,47,67,0.0643,0.6451,8
+KwaZulu-Natal,Wholesale,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,22758,2770264.79,887723.03,47,65,0.0643,0.6451,8
+KwaZulu-Natal,Wholesale,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,32771,1365310.69,558816.38,45,63,0.0616,0.6405,9
+KwaZulu-Natal,Wholesale,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,20744,183300.75,65682.27,47,48,0.0643,0.6391,10
+KwaZulu-Natal,Wholesale,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,20659,158813.09,55518.09,45,73,0.0616,0.6121,11
+KwaZulu-Natal,Wholesale,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,20897,538019.5,206175.14,44,66,0.0602,0.5988,12
+KwaZulu-Natal,Wholesale,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,11040,183723.13999999998,76524.74,46,60,0.0629,0.5856,13
+KwaZulu-Natal,Wholesale,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,20599,126726.42,50304.13,43,72,0.0588,0.5841,14
+KwaZulu-Natal,Wholesale,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,10954,111689.52,43884.26,44,63,0.0602,0.56,15
+KwaZulu-Natal,Wholesale,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,11635,800502.45,262383.7,41,66,0.0561,0.5252,16
+KwaZulu-Natal,Wholesale,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,11394,157625.78,55763.42,40,53,0.0547,0.5109,17
+KwaZulu-Natal,Wholesale,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,22778,1250161.93,297130.41,36,68,0.0492,0.4937,18
+KwaZulu-Natal,Wholesale,SKU037,Viper | 250ml can,Viper,Energy Drink,731,11013,123839.72,52585.61,38,65,0.052,0.484,19
+KwaZulu-Natal,Wholesale,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,11511,182923.61,62173.22,35,77,0.0479,0.4479,20
+KwaZulu-Natal,Wholesale,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,11412,150297.13,44165.53,35,61,0.0479,0.4475,21
+KwaZulu-Natal,Wholesale,SKU036,Viper | 500ml can,Viper,Energy Drink,731,11116,178997.84,75619.04,32,61,0.0438,0.4081,22
+KwaZulu-Natal,Wholesale,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,11114,150716.05,52690.57,32,60,0.0438,0.408,23
+Limpopo,Retail,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,8442,1007443.27,309121.02999999997,52,141,0.0711,0.6428,1
+Limpopo,Retail,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,9928,256805.8,91008.2,46,146,0.0629,0.5789,2
+Limpopo,Retail,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,9851,73421.02,24166.02,42,139,0.0575,0.5287,3
+Limpopo,Retail,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,13742,221649.72,89176.84,40,139,0.0547,0.5212,4
+Limpopo,Retail,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,9801,58226.89,21865.18,40,151,0.0547,0.5027,5
+Limpopo,Retail,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,13811,94577.07,30355.920000000002,37,142,0.0506,0.4824,6
+Limpopo,Retail,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,13712,99082.87,35596.31,37,140,0.0506,0.482,7
+Limpopo,Retail,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,13559,560237.23,226550.24,35,152,0.0479,0.4558,8
+Limpopo,Retail,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,9749,243247.07,88432.95,36,143,0.0492,0.4519,9
+Limpopo,Retail,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,9844,84038.26,28222.78,34,147,0.0465,0.4276,10
+Limpopo,Retail,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,8375,1071053.62,317722.37,34,138,0.0465,0.42,11
+Limpopo,Retail,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,5601,72616.29,23215.47,35,143,0.0479,0.4134,12
+Limpopo,Retail,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,5356,351271.41,103556.41,34,154,0.0465,0.3993,13
+Limpopo,Retail,SKU037,Viper | 250ml can,Viper,Energy Drink,731,4714,52207.54,21707.96,33,147,0.0451,0.3815,14
+Limpopo,Retail,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,14130,95228.98,36872.08,29,147,0.0397,0.3794,15
+Limpopo,Retail,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,5570,84588.3,26159.0,32,150,0.0438,0.3778,16
+Limpopo,Retail,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,5500,73178.33,24008.329999999998,32,127,0.0438,0.3772,17
+Limpopo,Retail,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,5489,69184.03,18136.329999999998,32,143,0.0438,0.3771,18
+Limpopo,Retail,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,8589,464722.42,105358.66,29,126,0.0397,0.3596,19
+Limpopo,Retail,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,4788,78392.75,31901.27,30,142,0.041,0.3474,20
+Limpopo,Retail,SKU006,Black Label | 330ml can,Black Label,Beer,731,8414,99454.47,30712.09,28,125,0.0383,0.3461,21
+Limpopo,Retail,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,8556,1098107.01,321136.65,27,158,0.0369,0.3341,22
+Limpopo,Retail,SKU036,Viper | 500ml can,Viper,Energy Drink,731,4789,75940.13,31402.43,28,137,0.0383,0.3246,23
+Limpopo,Retail,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,4716,47372.25,18180.21,28,136,0.0383,0.324,24
+Limpopo,Tavern,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,8549,1040771.46,333598.18,39,70,0.0534,0.4835,1
+Limpopo,Tavern,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,8449,464068.79,110562.62999999999,39,82,0.0534,0.4828,2
+Limpopo,Tavern,SKU006,Black Label | 330ml can,Black Label,Beer,731,8380,100192.61,31728.01,39,99,0.0534,0.4824,3
+Limpopo,Tavern,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,5063,80305.05,27194.18,39,78,0.0534,0.4555,4
+Limpopo,Tavern,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,8472,1107812.57,338470.25,36,98,0.0492,0.445,5
+Limpopo,Tavern,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,5191,68197.28,19920.98,36,67,0.0492,0.4209,6
+Limpopo,Tavern,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,5823,39259.62,15210.630000000001,34,87,0.0465,0.4031,7
+Limpopo,Tavern,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,5783,93466.08,37717.96,34,79,0.0465,0.4028,8
+Limpopo,Tavern,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,2334,14133.41,5474.27,36,98,0.0492,0.3816,9
+Limpopo,Tavern,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,5849,242104.69,98160.8,32,84,0.0438,0.3799,10
+Limpopo,Tavern,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,5093,68893.97,23973.71,32,75,0.0438,0.3739,11
+Limpopo,Tavern,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,2291,20007.42,7017.45,35,75,0.0479,0.3706,12
+Limpopo,Tavern,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,2372,18068.26,6208.26,34,68,0.0465,0.3614,13
+Limpopo,Tavern,SKU037,Viper | 250ml can,Viper,Energy Drink,731,2725,30580.3,12949.55,31,81,0.0424,0.3354,14
+Limpopo,Tavern,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,8709,1131420.15,348045.6,27,86,0.0369,0.3348,15
+Limpopo,Tavern,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,2409,63506.57,23276.27,31,84,0.0424,0.3302,16
+Limpopo,Tavern,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,5863,40297.21,13034.26,27,79,0.0369,0.3202,17
+Limpopo,Tavern,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,2861,29027.73,11318.14,29,92,0.0397,0.316,18
+Limpopo,Tavern,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,5174,71270.56,25015.0,27,90,0.0369,0.3156,19
+Limpopo,Tavern,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,2704,45033.99,18778.15,28,59,0.0383,0.3027,20
+Limpopo,Tavern,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,2377,60254.4,22507.64,28,95,0.0383,0.2977,21
+Limpopo,Tavern,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,5135,352701.39,115207.64,24,77,0.0328,0.2802,22
+Limpopo,Tavern,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,5934,42957.590000000004,15483.17,23,84,0.0315,0.2737,23
+Limpopo,Tavern,SKU036,Viper | 500ml can,Viper,Energy Drink,731,2723,43759.73,18435.83,25,75,0.0342,0.2705,24
+Limpopo,Wholesale,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,21493,145776.27,57010.18,56,79,0.0766,0.7641,1
+Limpopo,Wholesale,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,13377,82413.46,32784.79,56,58,0.0766,0.7278,2
+Limpopo,Wholesale,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,21383,347199.98,141067.86,52,73,0.0711,0.7089,3
+Limpopo,Wholesale,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,14726,1930311.83,593043.77,53,64,0.0725,0.6958,4
+Limpopo,Wholesale,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,21345,155467.25,56639.9,51,61,0.0698,0.6958,4
+Limpopo,Wholesale,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,13613,350984.7,134810.26,52,47,0.0711,0.6768,5
+Limpopo,Wholesale,SKU036,Viper | 500ml can,Viper,Energy Drink,731,7106,114302.11,48216.31,53,65,0.0725,0.643,6
+Limpopo,Wholesale,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,20927,872271.43,357257.96,47,66,0.0643,0.6397,7
+Limpopo,Wholesale,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,21198,146326.89,47756.19,46,68,0.0629,0.6266,8
+Limpopo,Wholesale,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,13456,118764.93,42469.409999999996,47,69,0.0643,0.6113,9
+Limpopo,Wholesale,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,15110,1835610.2,585711.0,46,67,0.0629,0.6053,10
+Limpopo,Wholesale,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,14761,1919001.76,591249.81,46,72,0.0629,0.6038,11
+Limpopo,Wholesale,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,14713,806992.28,191400.36,46,70,0.0629,0.6036,12
+Limpopo,Wholesale,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,7474,103292.76,36475.2,44,61,0.0602,0.5369,13
+Limpopo,Wholesale,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,7328,504751.77,165831.77,43,54,0.0588,0.5233,14
+Limpopo,Wholesale,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,7439,118367.05,40331.94,41,60,0.0561,0.5001,15
+Limpopo,Wholesale,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,7393,100200.16,34993.9,40,69,0.0547,0.4873,16
+Limpopo,Wholesale,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,7491,98564.05,28897.75,39,60,0.0534,0.4764,17
+Limpopo,Wholesale,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,13377,102963.52,36078.52,35,54,0.0479,0.4551,18
+Limpopo,Wholesale,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,7354,122639.06,51231.72,35,57,0.0479,0.4265,19
+Limpopo,Wholesale,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,13650,364499.16,136544.16,32,70,0.0438,0.417,20
+Limpopo,Wholesale,SKU006,Black Label | 330ml can,Black Label,Beer,731,15053,180319.78,57336.77,31,71,0.0424,0.4079,21
+Limpopo,Wholesale,SKU037,Viper | 250ml can,Viper,Energy Drink,731,7332,82409.43,34971.39,33,64,0.0451,0.4014,22
+Limpopo,Wholesale,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,7380,75304.88,29622.68,32,62,0.0438,0.3901,23
+Mpumalanga,Retail,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,8101,438498.4,99552.56,37,129,0.0506,0.4554,1
+Mpumalanga,Retail,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,12715,204955.31,82382.71,35,143,0.0479,0.4527,2
+Mpumalanga,Retail,SKU036,Viper | 500ml can,Viper,Energy Drink,731,4477,70921.02,29284.920000000002,38,146,0.052,0.4372,3
+Mpumalanga,Retail,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,8152,1047771.89,307488.77,35,152,0.0479,0.4314,4
+Mpumalanga,Retail,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,13049,89416.49,28738.64,31,143,0.0424,0.4018,5
+Mpumalanga,Retail,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,9015,53731.02,20285.37,32,148,0.0438,0.3989,6
+Mpumalanga,Retail,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,5006,66554.93000000001,21801.29,34,127,0.0465,0.3961,7
+Mpumalanga,Retail,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,12871,86724.11,33566.88,30,139,0.041,0.388,8
+Mpumalanga,Retail,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,12733,91841.02,32887.23,30,152,0.041,0.3875,9
+Mpumalanga,Retail,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,9187,237973.83,84550.93000000001,31,135,0.0424,0.3869,10
+Mpumalanga,Retail,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,4959,330425.9,101072.15000000001,33,107,0.0451,0.3838,11
+Mpumalanga,Retail,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,9393,80366.28,27107.97,29,140,0.0397,0.3632,12
+Mpumalanga,Retail,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,8115,969810.26,298537.46,29,149,0.0397,0.3574,13
+Mpumalanga,Retail,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,12864,532002.12,215419.08,27,135,0.0369,0.3492,14
+Mpumalanga,Retail,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,5060,77191.48,24112.08,29,148,0.0397,0.3386,15
+Mpumalanga,Retail,SKU037,Viper | 250ml can,Viper,Energy Drink,731,4343,48180.74,20081.53,29,135,0.0397,0.3325,16
+Mpumalanga,Retail,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,9065,67763.69,22438.69,26,126,0.0356,0.3244,17
+Mpumalanga,Retail,SKU006,Black Label | 330ml can,Black Label,Beer,731,8040,94773.21,29086.41,26,136,0.0356,0.3201,18
+Mpumalanga,Retail,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,7928,1015165.7,302042.1,25,129,0.0342,0.3071,19
+Mpumalanga,Retail,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,5085,64282.04,16991.54,26,127,0.0356,0.3038,20
+Mpumalanga,Retail,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,5231,67926.78,21789.36,25,153,0.0342,0.2928,21
+Mpumalanga,Retail,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,9547,238456.23,86849.87000000001,23,129,0.0315,0.2887,22
+Mpumalanga,Retail,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,4351,43706.6,16773.91,24,144,0.0328,0.2748,23
+Mpumalanga,Retail,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,4410,72554.94,29733.84,23,129,0.0315,0.2643,24
+Mpumalanga,Tavern,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,7823,951359.45,304240.89,40,75,0.0547,0.4904,1
+Mpumalanga,Tavern,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,2179,55384.55,20782.030000000002,41,81,0.0561,0.4312,2
+Mpumalanga,Tavern,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,5270,218456.08,88761.38,34,74,0.0465,0.3985,3
+Mpumalanga,Tavern,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,5308,36593.65,11911.45,33,61,0.0451,0.3868,4
+Mpumalanga,Tavern,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,5372,86803.98,35017.9,30,83,0.041,0.3522,5
+Mpumalanga,Tavern,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,4863,65790.93,22899.27,30,81,0.041,0.3481,6
+Mpumalanga,Tavern,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,4769,65723.59,23088.73,30,87,0.041,0.3473,7
+Mpumalanga,Tavern,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,2647,26816.54,10431.61,32,93,0.0438,0.3452,8
+Mpumalanga,Tavern,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,7974,1043621.07,319502.13,28,91,0.0383,0.3441,9
+Mpumalanga,Tavern,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,4871,63951.0,18650.7,29,84,0.0397,0.3371,10
+Mpumalanga,Tavern,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,4672,320629.39,104549.39,29,87,0.0397,0.3354,11
+Mpumalanga,Tavern,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,8077,443050.6,105108.92,27,91,0.0369,0.332,12
+Mpumalanga,Tavern,SKU006,Black Label | 330ml can,Black Label,Beer,731,8101,97031.82,30846.65,26,77,0.0356,0.3204,13
+Mpumalanga,Tavern,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,2517,41827.479999999996,17387.41,29,72,0.0397,0.3109,14
+Mpumalanga,Tavern,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,2232,58934.89,21660.49,28,78,0.0383,0.2953,15
+Mpumalanga,Tavern,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,2226,13540.47,5282.01,28,73,0.0383,0.2952,16
+Mpumalanga,Tavern,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,5415,36613.77,14249.82,25,74,0.0342,0.294,17
+Mpumalanga,Tavern,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,2253,17110.36,5845.360000000001,27,77,0.0369,0.2849,18
+Mpumalanga,Tavern,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,5322,38466.8,13825.94,23,89,0.0315,0.2703,19
+Mpumalanga,Tavern,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,7833,1018506.62,313928.27,22,79,0.0301,0.2699,20
+Mpumalanga,Tavern,SKU036,Viper | 500ml can,Viper,Energy Drink,731,2480,39892.33,16828.33,23,62,0.0315,0.2462,21
+Mpumalanga,Tavern,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,2152,18756.86,6555.0199999999995,22,82,0.0301,0.231,22
+Mpumalanga,Tavern,SKU037,Viper | 250ml can,Viper,Energy Drink,731,2677,30060.309999999998,12740.119999999999,21,86,0.0287,0.2265,23
+Mpumalanga,Tavern,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,4833,76590.87,25892.7,19,99,0.026,0.2206,24
+Mpumalanga,Wholesale,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,19669,319505.74,129896.58,48,70,0.0657,0.6496,1
+Mpumalanga,Wholesale,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,19629,135602.87,44328.02,48,62,0.0657,0.6494,2
+Mpumalanga,Wholesale,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,13628,1787412.96,549854.28,49,60,0.067,0.6378,3
+Mpumalanga,Wholesale,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,19769,824659.63,338144.54,47,59,0.0643,0.6361,4
+Mpumalanga,Wholesale,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,12501,322242.77,123726.89,46,48,0.0629,0.5934,5
+Mpumalanga,Wholesale,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,6922,110192.22,37580.44,49,60,0.067,0.5925,6
+Mpumalanga,Wholesale,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,14284,1857947.23,573101.43,45,64,0.0616,0.5893,7
+Mpumalanga,Wholesale,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,20100,146408.21,53345.21,41,63,0.0561,0.5559,8
+Mpumalanga,Wholesale,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,12569,96662.89,33817.89,43,63,0.0588,0.555,9
+Mpumalanga,Wholesale,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,12504,77014.5,30624.66,42,66,0.0575,0.5424,10
+Mpumalanga,Wholesale,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,20039,135899.64,53138.57,39,84,0.0534,0.529,11
+Mpumalanga,Wholesale,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,12595,336660.9,126324.4,40,56,0.0547,0.5164,12
+Mpumalanga,Wholesale,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,12499,110300.11,39430.78,39,75,0.0534,0.5037,13
+Mpumalanga,Wholesale,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,6880,114394.26,47589.46,37,72,0.0506,0.4471,14
+Mpumalanga,Wholesale,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,6991,96661.6,34162.06,36,63,0.0492,0.4355,15
+Mpumalanga,Wholesale,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,6716,68378.13,26806.09,36,71,0.0492,0.4336,16
+Mpumalanga,Wholesale,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,13762,755273.84,179471.76,32,64,0.0438,0.4174,17
+Mpumalanga,Wholesale,SKU006,Black Label | 330ml can,Black Label,Beer,731,13802,165113.73,52351.39,31,73,0.0424,0.4042,18
+Mpumalanga,Wholesale,SKU036,Viper | 500ml can,Viper,Energy Drink,731,6752,108906.75,46113.15,33,51,0.0451,0.3977,19
+Mpumalanga,Wholesale,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,7094,96086.67,33517.59,32,68,0.0438,0.3884,20
+Mpumalanga,Wholesale,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,14063,1709845.88,546554.52,28,76,0.0383,0.3658,21
+Mpumalanga,Wholesale,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,6848,470934.46,154214.46,30,69,0.041,0.3621,22
+Mpumalanga,Wholesale,SKU037,Viper | 250ml can,Viper,Energy Drink,731,6971,78432.17,33329.8,28,58,0.0383,0.3389,23
+Mpumalanga,Wholesale,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,6908,90893.7,26649.3,20,75,0.0274,0.2422,24
+North West,Retail,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,8463,50542.31,19144.58,38,129,0.052,0.4703,1
+North West,Retail,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,11999,496308.25,201012.86,36,137,0.0492,0.4621,2
+North West,Retail,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,11936,80591.32,31295.64,36,126,0.0492,0.4619,3
+North West,Retail,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,4816,61113.18,16324.38,39,122,0.0534,0.4528,4
+North West,Retail,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,4722,61751.57,20103.53,39,120,0.0534,0.4518,5
+North West,Retail,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,7442,888421.37,272819.13,36,144,0.0492,0.4386,6
+North West,Retail,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,4724,72263.16,22708.4,37,131,0.0506,0.4281,7
+North West,Retail,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,8706,74531.08,25168.06,34,141,0.0465,0.4218,8
+North West,Retail,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,8530,213944.43,78488.03,34,127,0.0465,0.4209,9
+North West,Retail,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,7537,407200.3,91852.22,33,144,0.0451,0.4026,10
+North West,Retail,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,4021,40455.98,15565.99,34,134,0.0465,0.3859,11
+North West,Retail,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,8507,63358.16,20823.16,31,138,0.0424,0.3837,12
+North West,Retail,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,4787,313710.72000000003,92311.97,33,151,0.0451,0.3822,13
+North West,Retail,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,7567,969261.86,288610.21,31,128,0.0424,0.3787,14
+North West,Retail,SKU037,Viper | 250ml can,Viper,Energy Drink,731,3994,44310.67,18469.489999999998,33,130,0.0451,0.374,15
+North West,Retail,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,11821,85479.84,30748.61,27,139,0.0369,0.346,16
+North West,Retail,SKU036,Viper | 500ml can,Viper,Energy Drink,731,4206,66915.03,27799.23,28,120,0.0383,0.3196,17
+North West,Retail,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,7418,955551.13,281922.55,26,142,0.0356,0.3173,18
+North West,Retail,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,12145,195668.32,78590.52,23,148,0.0315,0.2962,19
+North West,Retail,SKU006,Black Label | 330ml can,Black Label,Beer,731,7357,86925.34,26818.65,24,125,0.0328,0.292,20
+North West,Retail,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,4790,62863.36,20040.76,24,156,0.0328,0.278,21
+North West,Retail,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,4219,68953.43,27986.94,23,157,0.0315,0.2629,22
+North West,Retail,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,8641,223700.24,79395.54,21,141,0.0287,0.2601,23
+North West,Retail,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,11908,81447.64,26075.44,20,145,0.0274,0.2572,24
+North West,Tavern,SKU006,Black Label | 330ml can,Black Label,Beer,731,7306,87672.28,27982.26,36,72,0.0492,0.4377,1
+North West,Tavern,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,5051,36624.83,13238.7,37,68,0.0506,0.4315,2
+North West,Tavern,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,7237,879216.39,280571.75,33,92,0.0451,0.4008,3
+North West,Tavern,SKU037,Viper | 250ml can,Viper,Energy Drink,731,2357,26456.91,11207.119999999999,36,73,0.0492,0.3821,4
+North West,Tavern,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,2011,12228.67,4767.860000000001,35,76,0.0479,0.3644,5
+North West,Tavern,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,2334,38763.68,16100.539999999999,34,82,0.0465,0.3606,6
+North West,Tavern,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,4645,64059.05,22532.75,30,82,0.041,0.3462,7
+North West,Tavern,SKU036,Viper | 500ml can,Viper,Energy Drink,731,2328,37277.03,15626.630000000001,32,90,0.0438,0.3396,8
+North West,Tavern,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,5083,82056.66,33056.54,28,78,0.0383,0.3268,9
+North West,Tavern,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,7424,407941.23,97321.06999999999,26,75,0.0356,0.3173,10
+North West,Tavern,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,5011,33680.14,12984.710000000001,27,111,0.0369,0.3144,11
+North West,Tavern,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,4572,72515.08,24554.8,27,88,0.0369,0.311,12
+North West,Tavern,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,7389,969061.79,298066.7,25,68,0.0342,0.3046,13
+North West,Tavern,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,4990,207066.8,84262.9,26,65,0.0356,0.3031,14
+North West,Tavern,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,2203,58157.340000000004,21367.24,28,74,0.0383,0.2948,15
+North West,Tavern,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,2065,18030.809999999998,6322.26,28,78,0.0383,0.2924,16
+North West,Tavern,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,5016,34390.69,11066.29,25,85,0.0342,0.2914,17
+North West,Tavern,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,4449,58391.76,17016.06,24,88,0.0328,0.2755,18
+North West,Tavern,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,7531,977825.51,300412.06,22,84,0.0301,0.2687,19
+North West,Tavern,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,2002,50914.57,19122.81,25,78,0.0342,0.26,20
+North West,Tavern,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,4519,61075.88,21218.3,21,87,0.0287,0.2415,21
+North West,Tavern,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,2080,15754.22,5354.22,23,102,0.0315,0.2407,22
+North West,Tavern,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,4458,306194.23,100011.73,20,78,0.0274,0.2302,23
+North West,Tavern,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,2352,23915.55,9356.67,20,75,0.0274,0.2127,24
+North West,Wholesale,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,6178,62873.31,24631.489999999998,58,73,0.0793,0.6922,1
+North West,Wholesale,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,11681,300942.96,115448.68000000001,50,61,0.0684,0.6406,2
+North West,Wholesale,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,6479,89536.17,31613.91,53,71,0.0725,0.6363,3
+North West,Wholesale,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,18399,127136.7,41581.35,47,63,0.0643,0.6314,4
+North West,Wholesale,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,11680,103074.42,36848.82,49,70,0.067,0.6275,5
+North West,Wholesale,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,13196,1714144.1,527163.9,48,72,0.0657,0.6233,6
+North West,Wholesale,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,12650,1657973.25,509226.75,47,65,0.0643,0.6073,7
+North West,Wholesale,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,18317,297701.16,121125.28,45,67,0.0616,0.6046,8
+North West,Wholesale,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,18317,124678.07,49028.86,45,50,0.0616,0.6046,8
+North West,Wholesale,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,18496,769812.38,314625.82,42,67,0.0575,0.565,9
+North West,Wholesale,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,11676,312055.63,117066.43000000001,44,51,0.0602,0.5638,10
+North West,Wholesale,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,6276,104403.81999999999,43463.86,47,69,0.0643,0.5623,11
+North West,Wholesale,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,11810,72663.77,28848.670000000002,43,73,0.0588,0.5514,12
+North West,Wholesale,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,11777,90543.24,31658.24,43,74,0.0588,0.5512,13
+North West,Wholesale,SKU037,Viper | 250ml can,Viper,Energy Drink,731,6213,69862.2,29664.09,46,62,0.0629,0.5494,14
+North West,Wholesale,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,6427,442723.19,145474.44,45,57,0.0616,0.5401,15
+North West,Wholesale,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,18389,133943.84,48802.77,40,64,0.0547,0.5371,16
+North West,Wholesale,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,6391,86568.72,30200.1,44,74,0.0602,0.5275,17
+North West,Wholesale,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,12639,1536378.38,490880.3,40,62,0.0547,0.5166,18
+North West,Wholesale,SKU006,Black Label | 330ml can,Black Label,Beer,731,12768,153208.47,48893.91,36,54,0.0492,0.4652,19
+North West,Wholesale,SKU036,Viper | 500ml can,Viper,Energy Drink,731,6179,99453.19,41988.49,38,69,0.052,0.4539,20
+North West,Wholesale,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,6497,103372.15,35218.62,36,61,0.0492,0.4319,21
+North West,Wholesale,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,6418,84437.3,24749.899999999998,35,71,0.0479,0.4199,22
+North West,Wholesale,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,13065,717572.71,170933.11,32,66,0.0438,0.4151,23
+Northern Cape,Retail,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,5103,649055.49,190040.63999999998,48,156,0.0657,0.5609,1
+Northern Cape,Retail,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,5967,154808.15,55159.25,40,128,0.0547,0.4756,2
+Northern Cape,Retail,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,5388,290109.43,64675.509999999995,39,165,0.0534,0.4588,3
+Northern Cape,Retail,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,5282,629402.89,192475.85,39,153,0.0534,0.4578,4
+Northern Cape,Retail,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,8202,59254.85,21279.59,34,140,0.0465,0.4191,5
+Northern Cape,Retail,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,5153,665863.59,197919.66,35,126,0.0479,0.4094,6
+Northern Cape,Retail,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,5837,49665.51,16569.72,34,165,0.0465,0.4033,7
+Northern Cape,Retail,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,8475,58152.93,18744.18,32,129,0.0438,0.3962,8
+Northern Cape,Retail,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,8307,134369.42,54289.94,32,112,0.0438,0.3953,9
+Northern Cape,Retail,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,6057,150980.73,54795.57,33,137,0.0451,0.3928,10
+Northern Cape,Retail,SKU006,Black Label | 330ml can,Black Label,Beer,731,5051,59816.2,18549.53,33,115,0.0451,0.3846,11
+Northern Cape,Retail,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,8302,342810.02,138497.8,31,152,0.0424,0.3826,12
+Northern Cape,Retail,SKU037,Viper | 250ml can,Viper,Energy Drink,731,2705,29949.52,12448.17,35,147,0.0479,0.3786,13
+Northern Cape,Retail,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,8288,55944.98,21715.54,29,136,0.0397,0.3582,14
+Northern Cape,Retail,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,3399,44188.909999999996,14209.73,32,139,0.0438,0.3562,15
+Northern Cape,Retail,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,2761,45315.49,18506.18,32,133,0.0438,0.3471,16
+Northern Cape,Retail,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,3270,43391.19,14157.39,31,133,0.0424,0.3431,17
+Northern Cape,Retail,SKU036,Viper | 500ml can,Viper,Energy Drink,731,2826,44847.11,18565.31,31,129,0.0424,0.337,18
+Northern Cape,Retail,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,5940,35413.18,13375.78,27,146,0.0369,0.3206,19
+Northern Cape,Retail,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,2863,28721.82,10999.85,29,148,0.0397,0.316,20
+Northern Cape,Retail,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,3460,228295.78,68270.78,28,147,0.0383,0.3121,21
+Northern Cape,Retail,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,3418,43212.77,11425.369999999999,28,133,0.0383,0.3117,22
+Northern Cape,Retail,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,3207,49264.57,15623.14,25,131,0.0342,0.2761,23
+Northern Cape,Retail,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,6109,45740.26,15195.26,15,126,0.0205,0.1787,24
+Northern Cape,Tavern,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,3341,24270.86,8802.03,36,72,0.0492,0.3992,1
+Northern Cape,Tavern,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,4975,273702.56,65548.56,33,64,0.0451,0.3839,2
+Northern Cape,Tavern,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,4966,602956.37,192168.85,32,93,0.0438,0.3728,3
+Northern Cape,Tavern,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,1483,12919.96,4511.35,37,84,0.0506,0.3695,4
+Northern Cape,Tavern,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,3465,23371.079999999998,9060.630000000001,33,86,0.0451,0.3676,5
+Northern Cape,Tavern,SKU006,Black Label | 330ml can,Black Label,Beer,731,5082,60969.31,19449.37,31,71,0.0424,0.3618,6
+Northern Cape,Tavern,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,5048,655929.18,201861.58,31,84,0.0424,0.3615,7
+Northern Cape,Tavern,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,3036,41862.28,14720.44,32,80,0.0438,0.3512,8
+Northern Cape,Tavern,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,3521,56941.04,22998.6,31,75,0.0424,0.3463,9
+Northern Cape,Tavern,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,1365,36023.5,13228.0,35,76,0.0479,0.3458,10
+Northern Cape,Tavern,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,5194,681042.15,209375.01,29,74,0.0397,0.3397,11
+Northern Cape,Tavern,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,3019,207241.44,67612.69,30,83,0.041,0.3285,12
+Northern Cape,Tavern,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,1409,10715.85,3670.8500000000004,33,78,0.0451,0.327,13
+Northern Cape,Tavern,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,3031,48095.45,16300.26,28,78,0.0383,0.3071,14
+Northern Cape,Tavern,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,1699,17243.649999999998,6726.84,30,83,0.041,0.305,15
+Northern Cape,Tavern,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,3588,24630.64,7946.4400000000005,26,86,0.0356,0.2914,16
+Northern Cape,Tavern,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,1479,37751.55,14265.03,29,71,0.0397,0.2898,17
+Northern Cape,Tavern,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,3404,140884.78,57112.34,26,84,0.0356,0.2895,18
+Northern Cape,Tavern,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,3088,41766.2,14530.04,26,71,0.0356,0.2861,19
+Northern Cape,Tavern,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,3092,40574.9,11819.3,26,88,0.0356,0.2861,19
+Northern Cape,Tavern,SKU036,Viper | 500ml can,Viper,Energy Drink,731,1745,28071.81,11843.31,28,73,0.0383,0.2859,20
+Northern Cape,Tavern,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,1415,8628.279999999999,3378.63,24,75,0.0328,0.238,21
+Northern Cape,Tavern,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,1613,26749.399999999998,11087.17,23,82,0.0315,0.2327,22
+Northern Cape,Tavern,SKU037,Viper | 250ml can,Viper,Energy Drink,731,1706,19163.82,8126.0,22,70,0.0301,0.224,23
+Northern Cape,Wholesale,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,12818,93255.33,33907.99,59,68,0.0807,0.7633,1
+Northern Cape,Wholesale,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,12822,88533.35,28911.05,51,63,0.0698,0.6602,2
+Northern Cape,Wholesale,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,12588,204808.45,83460.13,50,55,0.0684,0.6457,3
+Northern Cape,Wholesale,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,8362,64280.1,22470.1,48,76,0.0657,0.5934,4
+Northern Cape,Wholesale,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,8780,482051.89,114696.69,47,71,0.0643,0.5839,5
+Northern Cape,Wholesale,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,12941,539972.11,221494.1,44,60,0.0602,0.57,6
+Northern Cape,Wholesale,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,12933,87887.53,34474.24,41,66,0.0561,0.5311,7
+Northern Cape,Wholesale,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,7981,70489.68,25237.41,43,60,0.0588,0.5283,8
+Northern Cape,Wholesale,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,8249,212690.85,81696.73000000001,41,48,0.0561,0.5059,9
+Northern Cape,Wholesale,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,8261,50876.33,20228.02,40,64,0.0547,0.4934,10
+Northern Cape,Wholesale,SKU037,Viper | 250ml can,Viper,Energy Drink,731,4308,48451.24,20578.48,42,64,0.0575,0.4812,11
+Northern Cape,Wholesale,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,4485,308422.08,100990.83,41,70,0.0561,0.4717,12
+Northern Cape,Wholesale,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,4691,61749.270000000004,18122.97,40,66,0.0547,0.4624,13
+Northern Cape,Wholesale,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,8846,1160122.22,356816.96,37,66,0.0506,0.4598,14
+Northern Cape,Wholesale,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,9125,1109252.36,354432.36,36,68,0.0492,0.4486,15
+Northern Cape,Wholesale,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,4433,61310.32,21679.3,39,58,0.0534,0.4484,16
+Northern Cape,Wholesale,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,4284,71306.65,29709.01,39,65,0.0534,0.4466,17
+Northern Cape,Wholesale,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,8731,1135559.5,350206.05,36,68,0.0492,0.4465,18
+Northern Cape,Wholesale,SKU036,Viper | 500ml can,Viper,Energy Drink,731,4434,71360.96,30124.760000000002,37,67,0.0506,0.4249,19
+Northern Cape,Wholesale,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,4365,44583.62,17564.27,35,55,0.0479,0.4015,20
+Northern Cape,Wholesale,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,8154,217518.23,81346.43000000001,32,79,0.0438,0.3945,21
+Northern Cape,Wholesale,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,4352,58918.36,20533.72,34,78,0.0465,0.3896,22
+Northern Cape,Wholesale,SKU006,Black Label | 330ml can,Black Label,Beer,731,8939,107339.89,34308.26,31,45,0.0424,0.3858,23
+Northern Cape,Wholesale,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,4484,71298.52,24261.36,29,69,0.0397,0.3338,24
+Western Cape,Retail,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,19772,135946.84,44007.04,44,117,0.0602,0.5955,1
+Western Cape,Retail,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,20333,841512.37,341117.24,39,137,0.0534,0.5297,2
+Western Cape,Retail,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,20397,329646.68,133019.6,38,125,0.052,0.516,3
+Western Cape,Retail,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,19575,141719.38,51087.13,37,132,0.0506,0.5,4
+Western Cape,Retail,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,14474,108177.01,35807.01,36,130,0.0492,0.4713,5
+Western Cape,Retail,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,12463,675011.82,153559.9,35,127,0.0479,0.4517,6
+Western Cape,Retail,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,12598,1508992.1300000001,466885.57,34,130,0.0465,0.439,7
+Western Cape,Retail,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,20147,135992.4,52785.29,32,130,0.0438,0.4341,8
+Western Cape,Retail,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,14803,369220.13,134148.49,33,134,0.0451,0.4331,9
+Western Cape,Retail,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,14284,85140.29,32146.65,31,146,0.0424,0.4056,10
+Western Cape,Retail,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,14361,123215.88,41789.01,30,132,0.041,0.3925,11
+Western Cape,Retail,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,12535,1594532.2,467008.95,29,166,0.0397,0.3746,12
+Western Cape,Retail,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,7096,116722.47,47820.31,30,128,0.041,0.3636,13
+Western Cape,Retail,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,12643,1631972.53,483861.7,27,126,0.0369,0.3485,14
+Western Cape,Retail,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,8197,108195.62,34914.44,28,158,0.0383,0.3451,15
+Western Cape,Retail,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,8187,107098.58,34889.24,28,117,0.0383,0.3451,15
+Western Cape,Retail,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,14601,377005.77999999997,133169.08,26,144,0.0356,0.3414,16
+Western Cape,Retail,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,8141,124266.59,38867.5,27,137,0.0369,0.3323,17
+Western Cape,Retail,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,8020,525753.1,154828.1,27,157,0.0369,0.3317,18
+Western Cape,Retail,SKU006,Black Label | 330ml can,Black Label,Beer,731,12895,152173.79,46821.64,25,132,0.0342,0.3237,19
+Western Cape,Retail,SKU036,Viper | 500ml can,Viper,Energy Drink,731,6967,110082.63,45289.53,24,156,0.0328,0.2902,20
+Western Cape,Retail,SKU037,Viper | 250ml can,Viper,Energy Drink,731,7088,78472.54,32613.18,23,145,0.0315,0.2793,21
+Western Cape,Retail,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,8135,103015.08,27359.579999999998,22,131,0.0301,0.271,22
+Western Cape,Retail,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,6902,69360.83,26637.45,21,144,0.0287,0.2537,23
+Western Cape,Tavern,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,8566,355244.42,144435.16,36,75,0.0492,0.4455,1
+Western Cape,Tavern,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,7696,122045.44,41314.4,30,83,0.041,0.3669,2
+Western Cape,Tavern,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,7514,101539.70999999999,35266.23,30,84,0.041,0.3659,3
+Western Cape,Tavern,SKU006,Black Label | 330ml can,Black Label,Beer,731,12415,148819.6,47389.05,28,74,0.0383,0.361,4
+Western Cape,Tavern,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,8601,139081.07,56167.43,28,83,0.0383,0.347,5
+Western Cape,Tavern,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,7722,101333.46,29518.86,28,87,0.0383,0.3429,6
+Western Cape,Tavern,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,8589,58060.28,22587.71,27,78,0.0369,0.3343,7
+Western Cape,Tavern,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,4071,67533.5,28004.09,29,88,0.0397,0.33,8
+Western Cape,Tavern,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,12498,687869.02,164952.69999999998,24,65,0.0328,0.3094,9
+Western Cape,Tavern,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,12430,1508878.6,480669.0,24,92,0.0328,0.3092,10
+Western Cape,Tavern,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,7435,510654.87,166786.12,25,78,0.0342,0.3049,11
+Western Cape,Tavern,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,12261,1606844.75,493423.34,23,78,0.0315,0.2965,12
+Western Cape,Tavern,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,12644,1640457.95,503130.15,22,101,0.0301,0.2843,13
+Western Cape,Tavern,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,7893,108785.91,38222.49,23,85,0.0315,0.2827,14
+Western Cape,Tavern,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,8471,58230.1,18839.95,22,77,0.0301,0.2722,15
+Western Cape,Tavern,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,3625,31555.309999999998,11001.56,24,84,0.0328,0.2688,16
+Western Cape,Tavern,SKU037,Viper | 250ml can,Viper,Energy Drink,731,4040,45233.53,19094.73,23,87,0.0315,0.2616,17
+Western Cape,Tavern,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,3608,21953.13,8567.45,23,82,0.0315,0.258,18
+Western Cape,Tavern,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,3546,93773.13,34554.93,23,62,0.0315,0.2575,19
+Western Cape,Tavern,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,3526,89674.47,33681.590000000004,23,82,0.0315,0.2573,20
+Western Cape,Tavern,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,3460,26360.09,9060.09,23,66,0.0315,0.2567,21
+Western Cape,Tavern,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,8311,60129.46,21649.53,20,92,0.0274,0.2473,22
+Western Cape,Tavern,SKU036,Viper | 500ml can,Viper,Energy Drink,731,4150,66562.5,27967.5,21,92,0.0287,0.2391,23
+Western Cape,Tavern,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,4017,40803.81,15938.58,17,76,0.0233,0.1934,24
+Western Cape,Wholesale,SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,731,31544,512902.67,208818.51,70,68,0.0958,0.9924,1
+Western Cape,Wholesale,SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,731,30527,210686.77,68736.22,51,68,0.0698,0.7208,2
+Western Cape,Wholesale,SKU035,Bolt | 250ml can,Bolt,Energy Drink,731,10747,109409.37,42885.44,50,69,0.0684,0.6349,3
+Western Cape,Wholesale,SKU005,Black Label | 12-pack 330ml,Black Label,Beer,731,22023,2858042.94,877074.09,46,80,0.0629,0.629,4
+Western Cape,Wholesale,SKU001,Castle | 12-pack 330ml,Castle,Beer,731,21366,2801014.63,860768.17,46,63,0.0629,0.6271,5
+Western Cape,Wholesale,SKU038,AquaPure | 1.5L bottle,AquaPure,Water,731,20240,178610.95,63850.15,46,69,0.0629,0.6237,6
+Western Cape,Wholesale,SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,731,31342,1304598.02,533271.4,44,76,0.0602,0.6232,7
+Western Cape,Wholesale,SKU016,Savanna | 330ml bottle,Savanna,Cider,731,10913,150964.94,53402.72,48,58,0.0657,0.6109,8
+Western Cape,Wholesale,SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,731,30837,224356.83,81581.52,43,77,0.0588,0.6078,9
+Western Cape,Wholesale,SKU021,Hunters | 6-pack 330ml,Hunters,Cider,731,11141,765942.66,250671.41,44,70,0.0602,0.561,10
+Western Cape,Wholesale,SKU006,Black Label | 330ml can,Black Label,Beer,731,21701,260348.58,83051.41,41,58,0.0561,0.5602,11
+Western Cape,Wholesale,SKU010,Hansa | 12-pack 330ml,Hansa,Beer,731,21474,2612665.58,836336.3,40,64,0.0547,0.5456,12
+Western Cape,Wholesale,SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,731,30993,210647.29,82646.2,38,64,0.052,0.5378,13
+Western Cape,Wholesale,SKU009,Carling | 6-pack 330ml,Carling,Beer,731,21308,1169679.91,278153.19,39,67,0.0534,0.5322,14
+Western Cape,Wholesale,SKU040,AquaPure | 500ml bottle,AquaPure,Water,731,19898,122472.58,48651.0,39,72,0.0534,0.5286,15
+Western Cape,Wholesale,SKU037,Viper | 250ml can,Viper,Energy Drink,731,10400,116836.03,49548.03,41,69,0.0561,0.5189,16
+Western Cape,Wholesale,SKU023,Strongbow | 330ml bottle,Strongbow,Cider,731,10708,141067.75,41483.35,40,50,0.0547,0.5076,17
+Western Cape,Wholesale,SKU020,Hunters | 330ml bottle,Hunters,Cider,731,10678,144714.11,50534.15,40,65,0.0547,0.5074,18
+Western Cape,Wholesale,SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,731,20018,515879.1,197993.26,36,60,0.0492,0.4873,19
+Western Cape,Wholesale,SKU036,Viper | 500ml can,Viper,Energy Drink,731,10738,172874.07,73010.67,38,67,0.052,0.4826,20
+Western Cape,Wholesale,SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,731,19881,152853.62,53448.62,33,70,0.0451,0.4464,21
+Western Cape,Wholesale,SKU024,Strongbow | 440ml can,Strongbow,Cider,731,11005,175060.51,59618.06,35,68,0.0479,0.4458,22
+Western Cape,Wholesale,SKU034,Bolt | 500ml can,Bolt,Energy Drink,731,10508,175054.88,73022.2,34,59,0.0465,0.4306,23
+Western Cape,Wholesale,SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,731,20110,536982.29,201145.29,27,66,0.0369,0.3656,24

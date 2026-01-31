@@ -1,0 +1,25 @@
+sku_id,sku_name,brand,category,pack_size,unit_cost,list_price
+SKU009,Carling | 6-pack 330ml,Carling,Beer,6-pack 330ml,41.84,55.46
+SKU010,Hansa | 12-pack 330ml,Hansa,Beer,12-pack 330ml,82.72,122.79
+SKU005,Black Label | 12-pack 330ml,Black Label,Beer,12-pack 330ml,89.95,131.3
+SKU006,Black Label | 330ml can,Black Label,Beer,330ml can,8.17,12.1
+SKU001,Castle | 12-pack 330ml,Castle,Beer,12-pack 330ml,90.81,132.31
+SKU021,Hunters | 6-pack 330ml,Hunters,Cider,6-pack 330ml,46.25,69.17
+SKU020,Hunters | 330ml bottle,Hunters,Cider,330ml bottle,8.82,13.62
+SKU016,Savanna | 330ml bottle,Savanna,Cider,330ml bottle,8.94,13.89
+SKU023,Strongbow | 330ml bottle,Strongbow,Cider,330ml bottle,9.3,13.23
+SKU024,Strongbow | 440ml can,Strongbow,Cider,440ml can,10.49,15.99
+SKU030,FizzUp | 330ml can,FizzUp,Soft Drink,330ml can,4.65,6.96
+SKU029,FizzUp | 6-pack 330ml,FizzUp,Soft Drink,6-pack 330ml,24.61,41.99
+SKU025,ColaCo | 330ml can,ColaCo,Soft Drink,330ml can,4.63,7.34
+SKU032,LemonLite | 2L bottle,LemonLite,Soft Drink,2L bottle,9.64,16.38
+SKU033,LemonLite | 330ml can,LemonLite,Soft Drink,330ml can,4.13,6.85
+SKU037,Viper | 250ml can,Viper,Energy Drink,250ml can,6.47,11.35
+SKU035,Bolt | 250ml can,Bolt,Energy Drink,250ml can,6.19,10.29
+SKU036,Viper | 500ml can,Viper,Energy Drink,500ml can,9.3,16.25
+SKU034,Bolt | 500ml can,Bolt,Energy Drink,500ml can,9.71,16.81
+SKU041,SpringFresh | 1.5L bottle,SpringFresh,Water,1.5L bottle,5.0,7.72
+SKU038,AquaPure | 1.5L bottle,AquaPure,Water,1.5L bottle,5.67,8.86
+SKU043,SpringFresh | 6-pack 500ml,SpringFresh,Water,6-pack 500ml,15.88,25.85
+SKU039,AquaPure | 6-pack 500ml,AquaPure,Water,6-pack 500ml,16.7,26.8
+SKU040,AquaPure | 500ml bottle,AquaPure,Water,500ml bottle,3.71,6.18
